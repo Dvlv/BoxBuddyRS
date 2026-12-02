@@ -40,8 +40,8 @@
             "mkdir -p /app/share/icons/hicolor/scalable/apps",
             "install -D icons/io.github.dvlv.boxbuddyrs.svg /app/share/icons/hicolor/scalable/apps",
 
-            "mkdir /app/icons",
-            "cp icons/*.svg /app/icons/",
+            "mkdir -p /app/share/boxbuddy/icons",
+            "cp icons/*.svg /app/share/boxbuddy/icons/",
 
             "cp -r po /app/",
 
