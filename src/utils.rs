@@ -715,29 +715,23 @@ pub fn is_nvidia() -> bool {
 }
 
 /// Set up gettext
-#[allow(unused_assignments)]
 pub fn set_up_localisation() {
     textdomain("boxbuddyrs").expect("failed to initialise gettext");
-    bind_textdomain_codeset("boxbuddyrs", "UTF-8").expect("failed to bind textdomain for gettext");
+    bind_textdomain_codeset("boxbuddyrs", "UTF-8")
+        .expect("failed to bind textdomain for gettext");
+
+    let locale_directory = if is_flatpak() {
+        "/app/share/locale"
+    } else if cfg!(debug_assertions) {
+        "./po"
+    } else {
+        "/usr/share/locale"
+    };
+
+    gettextrs::bindtextdomain("boxbuddyrs", locale_directory)
+        .expect("failed to bind textdomain");
 
     let language_code = env::var("LANG").unwrap_or_else(|_| "en_US".to_string());
-
-    let mut locale_directory = String::from("./po");
-
-    // --TRANSLATORS: Comment out the next 8 lines to test your development locale
-    /*if is_flatpak() {
-        locale_directory = String::from("/app/po");
-    } else {
-        let home_dir = env::var("HOME").unwrap_or_else(|_| ".".to_string());
-        let data_home =
-            env::var("XDG_DATA_HOME").unwrap_or_else(|_| format!("{home_dir}/.local/share"));
-
-        locale_directory = format!("{data_home}/locale");
-    }*/
-
-    let locale_directory_path = std::path::PathBuf::from(&locale_directory);
-    gettextrs::bindtextdomain("boxbuddyrs", locale_directory_path).expect("a");
-
     setlocale(LocaleCategory::LcMessages, language_code);
 }
 
@@ -852,22 +846,16 @@ pub fn has_host_access() -> bool {
 }
 
 /// Gets the path to icons which are not part of GTK
-#[allow(unreachable_code)]
 pub fn get_icon_file_path(icon: &str) -> String {
     if is_flatpak() {
-        return format!("/app/icons/{icon}");
+        return format!("/app/share/boxbuddy/icons/{icon}");
     }
 
-    // Runs only when developing
-    debug_assert!({
+    if cfg!(debug_assertions) {
         return format!("icons/{icon}");
-    });
+    }
 
-    let home_dir = env::var("HOME").unwrap_or_else(|_| ".".to_string());
-    let data_home =
-        env::var("XDG_DATA_HOME").unwrap_or_else(|_| format!("{home_dir}/.local/share"));
-
-    format!("{data_home}/icons/boxbuddy/{icon}")
+    format!("/usr/share/boxbuddy/icons/{icon}")
 }
 
 /// Get the path to the icon used in the Assemble button. Gets a light
