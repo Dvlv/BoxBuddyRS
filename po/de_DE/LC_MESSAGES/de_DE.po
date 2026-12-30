@@ -2,186 +2,221 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <vortex@z-ray.de>, 2024.
+# lzma79 <357816491+lzma79@users.noreply.github.com>, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
+"Project-Id-Version: unnamed project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-14 07:12+0000\n"
-"PO-Revision-Date: 2024-06-13 10:59+0200\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"POT-Creation-Date: 2026-08-15 11:10+0000\n"
+"PO-Revision-Date: 2026-12-30 12:50+0100\n"
+"Last-Translator: lzma79 <357816491+lzma79@users.noreply.github.com>\n"
+"Language-Team: German\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Gtranslator 51.0\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. TRANSLATORS: Button tooltip
-#: src/main.rs:150
+#: src/main.rs:160
 msgid "Create A Distrobox"
 msgstr "Eine Distrobox anlegen"
 
 #. TRANSLATORS: Button tooltip
-#: src/main.rs:169
+#: src/main.rs:167
+msgid "Upgrade All Boxes"
+msgstr "Alle Boxen aktualisieren"
+
+#. TRANSLATORS: Button tooltip
+#: src/main.rs:183
 msgid "Assemble A Distrobox"
 msgstr "Eine Distrobox zusammenbauen"
 
 #. TRANSLATORS: File type
-#: src/main.rs:175
+#: src/main.rs:189
 msgid "INI-Files"
 msgstr "INI-Dateien"
 
 #. TRANSLATORS: Button tooltip
-#: src/main.rs:196
+#: src/main.rs:209
 msgid "Menu"
 msgstr "Menü"
 
 #. TRANSLATORS: Menu Item
-#: src/main.rs:249
+#: src/main.rs:269
 msgid "Refresh"
 msgstr "Aktualisieren"
 
 #. TRANSLATORS: Menu Item
-#: src/main.rs:255
+#: src/main.rs:275
 msgid "Set Preferred Terminal"
-msgstr "Bevorzugte Konsole einstellen"
+msgstr "Bevorzugtes Terminal einstellen"
 
 #. TRANSLATORS: Menu Item
-#: src/main.rs:262
+#: src/main.rs:282
 msgid "About BoxBuddy"
 msgstr "Über BoxBuddy"
 
 #. TRANSLATORS: Menu Item
-#: src/main.rs:267
+#: src/main.rs:287
 msgid "Quit"
 msgstr "Beenden"
 
-#. TRANSLATORS: Error message
-#: src/main.rs:275
+#. TRANSLATORS: Error message shown when distrobox is not installed
+#: src/main.rs:318
 msgid "Distrobox not found!"
 msgstr "Distrobox konnte nicht gefunden werden!"
 
-#. TRANSLATORS: Error message
-#: src/main.rs:280
+#. TRANSLATORS: Error message shown when distrobox is not installed
+#: src/main.rs:320
 msgid "Distrobox could not be found, please ensure it is installed!"
 msgstr "Distrobox konnte nicht gefunden werden, bitte Installation überprüfen!"
 
+#. TRANSLATORS: Error message shown when neither podman nor docker is installed
+#: src/main.rs:329
+msgid "Podman / Docker not found!"
+msgstr "Podman / Docker nicht gefunden!"
+
+#. TRANSLATORS: Error message shown when neither podman nor docker is installed
+#: src/main.rs:331
+msgid "Could not find podman or docker, please install one of them!"
+msgstr ""
+"Konnte weder podman noch docker finden, bitte installieren Sie eines der "
+"beiden!"
+
 #. TRANSLATORS: Button tooltip
-#: src/main.rs:352
+#: src/main.rs:397
 msgid "Stop Box"
 msgstr "Box anhalten"
 
 #. TRANSLATORS: Row Label
-#: src/main.rs:381
+#: src/main.rs:426
 msgid "Open Terminal"
-msgstr "Konsole öffnen"
+msgstr "Terminal öffnen"
 
 #. TRANSLATORS: Row Label
-#: src/main.rs:394
+#: src/main.rs:439
 msgid "Upgrade Box"
 msgstr "Box aktualisieren"
 
 #. TRANSLATORS: Row Label
-#: src/main.rs:406
+#: src/main.rs:451
 msgid "View Applications"
 msgstr "Anwendungen anzeigen"
 
 #. TRANSLATORS: Row Label
-#: src/main.rs:429
+#: src/main.rs:474
 msgid "Delete Box"
 msgstr "Box löschen"
 
 #. TRANSLATORS: Row Label
-#: src/main.rs:442
+#: src/main.rs:487
 msgid "Clone Box"
 msgstr "Box klonen"
 
 #. TRANSLATORS: Row Label
-#: src/main.rs:462
+#: src/main.rs:507
 msgid "Install .deb File"
 msgstr ".deb Paket installieren"
 
 #. TRANSLATORS: Row Label
-#: src/main.rs:474
+#: src/main.rs:519
 msgid "Install .rpm File"
 msgstr ".rpm Paket installieren"
 
 #. TRANSLATORS: Popup Window Title
-#: src/main.rs:523 src/main.rs:581
+#: src/main.rs:568 src/main.rs:634
 msgid "Create New Distrobox"
 msgstr "Neue Distrobox anlegen"
 
 #. TRANSLATORS: Context label of the application doing something
-#: src/main.rs:535
+#: src/main.rs:580
 msgid "Assembling Distroboxes, please wait..."
 msgstr "Stelle Distroboxen zusammen, bitte warten..."
 
 #. TRANSLATORS: Button Label
-#: src/main.rs:589
+#: src/main.rs:642
 msgid "Create"
 msgstr "Erstellen"
 
 #. TRANSLATORS: Button Label
-#: src/main.rs:594
+#: src/main.rs:648
 msgid "Additional Information"
 msgstr "Weitere Informationen"
 
 #. TRANSLATORS: Button Label
-#: src/main.rs:599 src/main.rs:1078 src/main.rs:1123 src/main.rs:1353
-#: src/main.rs:1568
+#: src/main.rs:653 src/main.rs:1220 src/main.rs:1265 src/main.rs:1513
+#: src/main.rs:1731
 msgid "Cancel"
 msgstr "Abbrechen"
 
 #. TRANSLATORS: Entry Label - Name input for new distrobox
-#: src/main.rs:633 src/main.rs:1161
+#: src/main.rs:695 src/main.rs:1303
 msgid "Name"
 msgstr "Name"
 
 #. TRANSLATORS: Entry Label - Select home directory for new distrobox
-#: src/main.rs:654
+#: src/main.rs:716
 msgid "Home Directory (Leave blank for default)"
 msgstr "Nutzerverzeichnis (Leer lassen für Standard)"
 
+#. TRANSLATORS: Entry Label - Custom hostname for the new distrobox
+#: src/main.rs:736
+msgid "Hostname (Leave blank for default)"
+msgstr "Hostname (Leer lassen für Standard)"
+
+#. TRANSLATORS: Help text explaining what distrobox uses when no hostname is given
+#: src/main.rs:739
+msgid "Defaults to the box name followed by your machine's hostname"
+msgstr "Standardmäßig der Boxname gefolgt von dem Hostname Ihrer Maschine"
+
 #. TRANSLATORS - Label for Dropdown where the user selects the container image to create
-#: src/main.rs:687
+#: src/main.rs:759
 msgid "Image"
 msgstr "Abbild"
 
 #. TRANSLATORS - Label for Toggle when creating box to add systemd support
-#: src/main.rs:694
+#: src/main.rs:766
 msgid "Use init system"
 msgstr "Init System verwenden"
 
+#. TRANSLATORS: Explanation of what the 'use init system' toggle does
+#: src/main.rs:768
+msgid "Adds systemd support - ignore if you're not sure"
+msgstr ""
+"Fügt systemd Unterstützung hinzu - ignorieren wenn Sie sich unsicher sind"
+
 #. TRANSLATORS: Button tooltip
-#: src/main.rs:801
+#: src/main.rs:893
 msgid "Add a volume"
 msgstr "Laufwerk hinzufügen"
 
 #. TRANSLATORS: Button tooltip
-#: src/main.rs:814
+#: src/main.rs:906
 msgid "Remove volume"
 msgstr "Laufwerk entfernen"
 
 #. TRANSLATORS: Help text for volume input
-#: src/main.rs:827
+#: src/main.rs:919
 msgid "Enter the location to mount this folder inside your new box"
 msgstr ""
 "Geben Sie den Pfad an unter welchem dieses Laufwerk in Ihrer neuen Distrobox "
 "verfügbar sein soll"
 
 #. TRANSLATORS: Subheading
-#: src/main.rs:851
+#: src/main.rs:943
 msgid "Additional Volumes:"
 msgstr "Zusätzliche Laufwerke:"
 
 #. TRANSLATORS: Context for the Additional Volumes subheading
-#: src/main.rs:854
+#: src/main.rs:946
 msgid "Additional directories the new box should be able to access"
 msgstr "Zusätzliche Verzeichnisse auf die die neue Box Zugriff haben soll"
 
 #. TRANSLATORS: Description of the application
-#: src/main.rs:878
+#: src/main.rs:970
 msgid ""
 "A Graphical Manager for your Distroboxes.\n"
 "    \n"
@@ -193,120 +228,126 @@ msgid ""
 msgstr ""
 "Eine Benutzeroberfläche zur Verwaltung von Distroboxen.\n"
 "    \n"
-"BoxBuddy ist nicht Teil von oder unterstützt durch Linux Distributionen "
-"oder Firmen.\n"
+"BoxBuddy ist nicht Teil von oder unterstützt durch Linux Distributionen oder "
+"Firmen.\n"
 "    \n"
 "Markennamen, Dienstleistungsmarken und Logos sind Eigentum ihrer jeweiligen "
 "Eigentümer."
 
 #. TRANSLATORS: Window Title - shows list of installed applications in distrobox
-#: src/main.rs:912
+#: src/main.rs:1005
 msgid "Installed Applications"
 msgstr "Installierte Anwendungen"
 
 #. TRANSLATORS: Loading Message
-#: src/main.rs:930
+#: src/main.rs:1023
 msgid "Loading..."
 msgstr "Lade..."
 
-#. TRANSLATORS: Error Message
-#: src/main.rs:973
+#: src/main.rs:1071
 msgid "No Applications Installed"
 msgstr "Keine Anwendungen installiert"
 
 #. TRANSLATORS: Window Title
-#: src/main.rs:978
+#: src/main.rs:1076
 msgid "Available Applications"
 msgstr "Verfügbare Anwendungen"
 
 #. TRANSLATORS: Button Label
-#: src/main.rs:991
+#: src/main.rs:1089
 msgid "Run"
 msgstr "Ausführen"
 
 #. TRANSLATORS: Button Label
-#: src/main.rs:1007
+#: src/main.rs:1105
 msgid "Remove From Menu"
 msgstr "Aus Menü entfernen"
 
-#. TRANSLATORS: Button Label
-#: src/main.rs:1024
+#: src/main.rs:1123
 msgid "Add To Menu"
 msgstr "Zu Menü hinzufügen"
 
+#: src/main.rs:1147
+msgid "No Binaries Exported"
+msgstr "Keine Binärdateien exportiert"
+
+#: src/main.rs:1155
+msgid "Exported Binaries"
+msgstr "Exportierte Binärdateien"
+
+#. TRANSLATORS: Button Text
+#: src/main.rs:1164
+msgid "Remove"
+msgstr "Entfernen"
+
 #. TRANSLATORS: Success Message
-#: src/main.rs:1055
+#: src/main.rs:1189
 msgid "App Exported!"
 msgstr "Anwendung exportiert!"
 
 #. TRANSLATORS: Success Message
-#: src/main.rs:1061
+#: src/main.rs:1195
 msgid "App Removed!"
 msgstr "Anwendung entfernt!"
 
 #. TRANSLATORS: Confirmation Dialogue
-#: src/main.rs:1072
+#: src/main.rs:1211
 msgid "Really Delete?"
 msgstr "Wirklich Löschen?"
 
-#. TRANSLATORS: Confirmation Dialogue - {} replaced with the name of the Distrobox
-#: src/main.rs:1074
-msgid "Are you sure you want to delete {}?"
-msgstr "Sind Sie sich sicher, dass Sie {} löschen wollen?"
-
 #. TRANSLATORS: Button Label
-#: src/main.rs:1080
+#: src/main.rs:1222
 msgid "Delete"
 msgstr "Löschen"
 
 #. TRANSLATORS: Success Text
-#: src/main.rs:1093
+#: src/main.rs:1235
 msgid "Box Deleted!"
 msgstr "Box gelöscht!"
 
 #. TRANSLATORS: Button Label
-#: src/main.rs:1115 src/main.rs:1119
+#: src/main.rs:1257 src/main.rs:1261
 msgid "Clone"
 msgstr "Klonen"
 
 #. TRANSLATORS: Title / Instruction label
-#: src/main.rs:1145
+#: src/main.rs:1287
 msgid "Enter the name of your new box"
 msgstr "Name der neuen Distrobox"
 
-#: src/main.rs:1149
+#: src/main.rs:1291
 msgid "Note: Cloning can take a long time, please be patient"
 msgstr "Hinweis: Das Klonen kann länger dauern, bitte haben Sie Geduld."
 
 #. TRANSLATORS: Error Message
-#: src/main.rs:1230
+#: src/main.rs:1392
 msgid "Please install one of the supported terminals:"
 msgstr "Bitte installieren Sie einen der unterstützen Terminal Emulatoren:"
 
 #. TRANSLATORS: Error Message
-#: src/main.rs:1235
+#: src/main.rs:1397
 msgid "No supported terminal found"
 msgstr "Keinen unterstützen Terminal Emulator gefunden"
 
 #. TRANSLATORS: Button Label
-#: src/main.rs:1240 src/main.rs:1278 src/main.rs:1296 src/main.rs:1332
-#: src/main.rs:1511 src/main.rs:1533
+#: src/main.rs:1402 src/main.rs:1438 src/main.rs:1456 src/main.rs:1492
+#: src/main.rs:1671 src/main.rs:1696
 msgid "Ok"
 msgstr "Okay"
 
 #. TRANSLATORS: Error Message
-#: src/main.rs:1253
+#: src/main.rs:1413
 msgid "No Boxes"
 msgstr "Keine Boxen"
 
 #. TRANSLATORS: Instructions
-#: src/main.rs:1256
+#: src/main.rs:1416
 msgid "Click the + at the top-left to create your first box!"
 msgstr ""
 "Klicken Sie auf + in der oberen linken Ecke um die erste Box zu erstellen!"
 
 #. TRANSLATORS: Error / Info Message
-#: src/main.rs:1268
+#: src/main.rs:1428
 msgid ""
 "You appear to be using a Flatpak of BoxBuddy without filesystem access. If "
 "you wish to set a Custom Home Directory you will need to grant filesystem "
@@ -320,12 +361,12 @@ msgstr ""
 "a>"
 
 #. TRANSLATORS: Popup Heading
-#: src/main.rs:1272
+#: src/main.rs:1432
 msgid "Sandboxed Flatpak Detected"
 msgstr "Flatpak Sandbox erkannt"
 
 #. TRANSLATORS: Error / Info Message
-#: src/main.rs:1287
+#: src/main.rs:1447
 msgid ""
 "Distrobox can already access folders in your home directory - even if you "
 "have specified a custom home folder"
@@ -334,60 +375,45 @@ msgstr ""
 "benutzerdefiniertes Nutzerverzeichnis angegeben haben"
 
 #. TRANSLATORS: Popup Heading
-#: src/main.rs:1291
+#: src/main.rs:1451
 msgid "Volume is already accessible"
 msgstr "Laufwerkszugriff bereits gewährt"
 
-#. TRANSLATORS: Error / Info Message - {} replaced with .deb or .rpm
-#: src/main.rs:1321
-msgid "You don't appear to have any boxes which can install {} files"
-msgstr "Keine Distrobox vorhanden, die {} Dateien installieren kann"
-
 #. TRANSLATORS: Popup Heading
-#: src/main.rs:1327
+#: src/main.rs:1487
 msgid "No Suitable Boxes Found"
 msgstr "Keine passenden Boxen gefunden"
 
-#. TRANSLATORS: Popup Window Title - {} replaced with .deb or .rpm
-#: src/main.rs:1341
-msgid "Install {} File"
-msgstr "{} Datei installieren"
-
 #. TRANSLATORS: Button Label
-#: src/main.rs:1349
+#: src/main.rs:1509
 msgid "Install"
 msgstr "Installieren"
 
-#. TRANSLATORS: Info message - {} replaced with a file path
-#: src/main.rs:1373
-msgid "Installing: {}"
-msgstr "Installiere: {}"
-
-#: src/main.rs:1377
+#: src/main.rs:1537
 msgid "Select a box to install this file into:"
 msgstr "Wählen Sie eine Box, in der diese Datei installiert werden soll:"
 
 #. TRANSLATORS - Label for Dropdown of existing Boxes to install .deb or .rpm into
-#: src/main.rs:1395
+#: src/main.rs:1555
 msgid "Box"
 msgstr "Box"
 
 #. TRANSLATORS: File type
-#: src/main.rs:1433
+#: src/main.rs:1593
 msgid "DEB Files"
 msgstr "DEB Dateien"
 
 #. TRANSLATORS: File type
-#: src/main.rs:1468
+#: src/main.rs:1628
 msgid "RPM Files"
 msgstr "RPM Dateien"
 
 #. TRANSLATORS: Error / Info Message
-#: src/main.rs:1501
+#: src/main.rs:1661
 msgid ""
 "This file is not accessible to Flatpak - please copy it to your Downloads "
-"folder, or allow filesystem access. Please see the <a href='https://dvlv."
-"github.io/BoxBuddyRS/tips'>documentation for details.</a>"
+"folder, or allow filesystem access. Please see the <a href='https://"
+"dvlv.github.io/BoxBuddyRS/tips'>documentation for details.</a>"
 msgstr ""
 "Auf diese Datei kann nicht zugegriffen werden. Bitte kopieren Sie diese in "
 "Ihren Downloads Ordner oder erlauben Sie den Dateisystemzugriff. Weitere "
@@ -395,49 +421,59 @@ msgstr ""
 "tips'>Dokumentation.</a>"
 
 #. TRANSLATORS: Popup Heading
-#: src/main.rs:1505
+#: src/main.rs:1665
 msgid "File Not Accessible"
 msgstr "Kein Zugriff"
 
-#. TRANSLATORS: Error / Info Message - {} replaced with .deb or .rpm
-#: src/main.rs:1524
-msgid "This file does not appear to be a {} file"
-msgstr "Diese Datei ist keine gültige {} Datei"
-
 #. TRANSLATORS: Popup Heading
-#: src/main.rs:1528
+#: src/main.rs:1691
 msgid "Incorrect File Type"
 msgstr "Dateityp ist nicht korrekt"
 
 #. TRANSLATORS: Popup Window Title
-#: src/main.rs:1556
+#: src/main.rs:1719
 msgid "Preferred Terminal"
-msgstr "Bevorzugte Konsole"
+msgstr "Bevorzugtes Terminal"
 
 #. TRANSLATORS: Button Label
-#: src/main.rs:1564
+#: src/main.rs:1727
 msgid "Save"
 msgstr "Speichern"
 
 #. TRANSLATORS: Instructions label
-#: src/main.rs:1585
+#: src/main.rs:1748
 msgid "Select your preferred terminal"
-msgstr "Wählen Sie Ihre bevorzugte Konsole"
+msgstr "Wählen Sie Ihre bevorzugtes Terminal"
 
 #. TRANSLATORS: Label for Dropdown of terminals available
-#: src/main.rs:1605
+#: src/main.rs:1768
 msgid "Terminal"
-msgstr "Konsole"
+msgstr "Terminal"
 
 #. TRANSLATORS: Success Message
-#: src/main.rs:1627
+#: src/main.rs:1790
 msgid "Terminal Preference Saved!"
 msgstr "Präferenz gespeichert!"
 
 #. TRANSLATORS: Error Message
-#: src/main.rs:1638
+#: src/main.rs:1801
 msgid "Sorry, Preference Could Not Be Saved"
 msgstr "Das tut uns leid, Präferenz konnte nicht gespeichert werden"
+
+#~ msgid "Are you sure you want to delete {}?"
+#~ msgstr "Sind Sie sich sicher, dass Sie {} löschen wollen?"
+
+#~ msgid "You don't appear to have any boxes which can install {} files"
+#~ msgstr "Keine Distrobox vorhanden, die {} Dateien installieren kann"
+
+#~ msgid "Install {} File"
+#~ msgstr "{} Datei installieren"
+
+#~ msgid "Installing: {}"
+#~ msgstr "Installiere: {}"
+
+#~ msgid "This file does not appear to be a {} file"
+#~ msgstr "Diese Datei ist keine gültige {} Datei"
 
 #~ msgid "Reload"
 #~ msgstr "Aktualisieren"
