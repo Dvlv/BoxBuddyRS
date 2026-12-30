@@ -443,7 +443,7 @@ msgstr "Speichern"
 #. TRANSLATORS: Instructions label
 #: src/main.rs:1748
 msgid "Select your preferred terminal"
-msgstr "Wählen Sie Ihre bevorzugtes Terminal"
+msgstr "Wählen Sie Ihr bevorzugtes Terminal"
 
 #. TRANSLATORS: Label for Dropdown of terminals available
 #: src/main.rs:1768
