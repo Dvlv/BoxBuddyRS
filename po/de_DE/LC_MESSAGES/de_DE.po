@@ -186,7 +186,7 @@ msgstr "Init System verwenden"
 #: src/main.rs:768
 msgid "Adds systemd support - ignore if you're not sure"
 msgstr ""
-"Fügt systemd Unterstützung hinzu - ignorieren wenn Sie sich unsicher sind"
+"Fügt systemd Unterstützung hinzu - ignorieren, falls Sie sich nicht sicher sind"
 
 #. TRANSLATORS: Button tooltip
 #: src/main.rs:893
